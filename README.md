@@ -1,20 +1,22 @@
-# 3D Simulation Builder
+# 3D Simulation Builder Skill
 
-Turn a real campus, neighborhood, or town into a walkable browser world. This Agent Skill gives a coding assistant a workflow for finding geographic data, building outdoor spaces, modeling landmarks, and measuring how the scene runs on phones and desktops. You can start with an empty game project or apply one part of the workflow to an existing scene.
+**An Agent Skill for building walkable 3D browser worlds from real places.**
 
-**See a finished example:** explore Texas A&M’s Academic Plaza, ride a scooter to class, or fly to the O&M weather radar. [Play Aggieland](https://am-simulator.vercel.app/) · [TAMU walkthrough and example brief](examples/tamu/README.md)
+Give your coding assistant a campus, neighborhood, town, or boundary. The skill guides it through finding geographic data, building walkable outdoor spaces, modeling landmarks, and tuning the scene for phones and desktops. Use it to start a new project or improve an existing scene.
 
-## Install
+**Example · Aggieland Campus Simulator.** Explore Texas A&M’s Academic Plaza, ride a scooter to class, or fly to the O&M weather radar. [Play Aggieland](https://jz0204.github.io/am_simulator/) · [TAMU walkthrough and example brief](examples/tamu/README.md)
 
-From the directory of the game you want to build, run these commands for a project-local Codex installation:
+## Install in Codex
+
+Run these commands from the project directory where you want to build the world.
 
 ```sh
-git clone https://github.com/jz0204/3D-simulation-builder.git ../3D-simulation-builder
+git clone https://github.com/jz0204/3D-simulation-builder-skill.git ../3D-simulation-builder-skill
 mkdir -p .agents/skills
-cp -R ../3D-simulation-builder/skills/3d-simulation-builder .agents/skills/
+cp -R ../3D-simulation-builder-skill/skills/3d-simulation-builder .agents/skills/
 ```
 
-Open the game project in a new Codex session and mention `$3d-simulation-builder` in your request. For a personal installation, copy the same folder into `~/.agents/skills/`. Claude Code and clients that import ZIP files can use the same package. [Client-specific instructions in English and Chinese](skills/3d-simulation-builder/README.md)
+Open the project in a new Codex session and start your request with `$3d-simulation-builder`. For a personal installation, copy the same folder into `~/.agents/skills/`. Claude Code and clients that import ZIP files can use the same package. [Client-specific instructions in English and Chinese](skills/3d-simulation-builder/README.md)
 
 ## Try it
 
